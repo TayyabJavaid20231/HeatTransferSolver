@@ -10,15 +10,30 @@ For this project, you will be looking at the steady-state solutions for the 2D [
 
 
 ## Prerequisites
-The project is implemented using Object Oriented approach. All the implemented libraries are standard libraries and does not required any external dependency. The source directory should include `main.cpp`, `Domain.cpp` and `AnalyticalSolver.cpp` file provided with this code. The program can be run using g++ main.cpp command.
+The project is implemented using Object Oriented approach. There are 2 parts of code. The folder ProjectMain contains project for main run. Main project is compiled using cmake. 
+Other folders are developed to study performance analysis. To study performance, you need valgrind tool as well. For further performance aspects, read Performance.md file. Performance.md file will highlight implementation of performance analysis. The current file will only highlight implementation of main project.
+
+
 
 ## Fundamentals
 This code solves steady 2D Heat equation with finite difference scheme. The difference equations are formulated based of Upwind discretization. The present version only works for rectangular plate with structured grid. Multiple boundary conditions including conduction, convection, insulation and heat flux can be applied to each boundary. The solver uses Jacobi and Gauss Siedel method to iterate over the domain.
 The code is developed in three classes. The "Grid" class generates the grid and maintains the database for variable. The "Boundary" class takes Grid object as a reference and regulate the boundaries while iteration. The "Solver" class contains both jacobi and gauss siedel method and iterate over the domain. It also requires Grid object as a reference. 
 
 ## Usage
-At this stage of the project; the analytical and numerical solutions (Gauss Seidel and Jacobian), for various boundary conditions are implemented at `main.cpp`, `Domain.cpp` and `AnalyticalSolver.cpp` files. Also, this time the inputs can be given by the users. The created model can solve constant temperature, constant heat flux, insulated, and convective boundary conditions.
+At this stage of the project; the analytical and numerical solutions (Gauss Seidel and Jacobian), for various boundary conditions are implemented at `main.cpp`, `Grid.cpp`, `Boundary.cpp`, `Solver.cpp` and `AnalyticalSolver.cpp` files. Also, this time the inputs can be given by the users. The created model can solve constant temperature, constant heat flux, insulated, and convective boundary conditions.
 
+The following commands can be followed to run main case.
+1- Move to "built" directory in ProjectMain folder.
+2- Delete "CMakeCache.txt" file, if any.
+3- Configure configuration files with following command:	cmake ../src/.
+4- Run following command to compile:				make
+5- To run:							./output
+6- To visualize, change the directory				../outputs
+7- Then use python command as: 					python3 plot.py
+This will generate output.png file. Please note that you can change line 5 and 13 in plot.py file to suit your needs.
+
+
+The current model only solved for 2D problems. Consider it as a thin plate.
 ![2D conduction in a thin rectangular plate](./2dheattransfersetup.png)
 
 The 2D heat transfer problem is defined in this project as following:

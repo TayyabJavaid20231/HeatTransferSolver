@@ -23,13 +23,13 @@ The code is developed in three classes. The "Grid" class generates the grid and 
 At this stage of the project; the analytical and numerical solutions (Gauss Seidel and Jacobian), for various boundary conditions are implemented at `main.cpp`, `Grid.cpp`, `Boundary.cpp`, `Solver.cpp` and `AnalyticalSolver.cpp` files. Also, this time the inputs can be given by the users. The created model can solve constant temperature, constant heat flux, insulated, and convective boundary conditions.
 
 The following commands can be followed to run main case.
-1- Move to "built" directory in ProjectMain folder.
-2- Delete "CMakeCache.txt" file, if any.
-3- Configure configuration files with following command:	cmake ../src/.
-4- Run following command to compile:				make
-5- To run:							./output
-6- To visualize, change the directory				../outputs
-7- Then use python command as: 					python3 plot.py
+- Move to "built" directory in ProjectMain folder.
+- Delete "CMakeCache.txt" file, if any.
+- Configure configuration files with following command:	cmake ../src/.
+- Run following command to compile:				make
+- To run:							./output
+- To visualize, change the directory				../outputs
+- Then use python command as: 					python3 plot.py
 This will generate output.png file. Please note that you can change line 5 and 13 in plot.py file to suit your needs.
 
 

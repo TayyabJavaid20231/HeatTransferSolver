@@ -31,8 +31,9 @@ The below all evaluations are given for following boundary condition:
 
 Time taken by solver: 15.53s
 
-[Results 1](./resultPerformance1.png)
 
+[Results 1](./resultPerformance1.png)
+(click the link to see the screenshot)
 
 
 Major calls are for std::vector\<std::vector\<\>\> (Domain Matrix) and
@@ -52,6 +53,7 @@ case.
 Time taken by solver: 15.8 s
 
 [Results 2](./resultPerformance2.png)
+(click the link to see the screenshot)
 
 It is not much expensive compared to Gauss implementation, but one can
 observe that Solver::iterateJacobi() takes significantly more time for
@@ -97,6 +99,7 @@ Time taken by solver: 16s
 
 
 [Results 3](./resultPerformance3.png)
+(click the link to see the screenshot)
 
 As can be seen, the call for std::vector\<std::vector\<\>\>(Matrix) is
 not the top time consuming call. Rather we have std::accumulate call
@@ -104,6 +107,7 @@ appearing in top 5 calls. The advantage of STL algorithms is balanced
 out due to these calls. This optimization is discarded.
 
 ## Performance Implementation 2:
+(click the link to see the screenshot)
 
 In v3.2, the consideration of functional calls to get number of columns
 and rows from Grid class is considered. As can be seen in above
@@ -117,6 +121,7 @@ to call functions, rather variables can be accessed by solver object.
 Time taken by solver: 13.5 s
 
 [Results 4](./resultPerformance4.png)
+(click the link to see the screenshot)
 
 As can be seen, now there is no call Get\_Columns. The performance has
 increased due to this.
@@ -132,6 +137,7 @@ is removed. Also, this implementation is built on Implementation 2.
 Time taken by solver: 9.62 s
 
 [Results 5](./resultPerformance5.png)
+(click the link to see the screenshot)
 
 Significant performance improvement can be observed because of the above
 implementation. Also, values are streamed out every 30 iterations rather
@@ -149,6 +155,7 @@ case.
 Time taken by solver: 28.5 s
 
 [Results 6](./resultPerformance6.png)
+(click the link to see the screenshot)
 
 As can be seen, the Matrix access is not the most expensive, but since
 the pointer is pointing to whole matrix, it requires dereferencing

@@ -4,6 +4,7 @@
 #include "Boundary.h"
 #include <iostream>
 #include <cmath>
+#include <memory>
 
 
 class Grid;
@@ -17,7 +18,7 @@ class Solver  {
 		double _residual;
 		int _rows;
 		int _columns;
-		
+		std::vector<Boundary> _boundaries;
 	
 	public:
 		Solver(Grid& grid); //  : _grid(grid)

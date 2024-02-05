@@ -1,5 +1,5 @@
 #include "Grid.h"
-#include <memory>
+
 
 
 
@@ -13,8 +13,8 @@ Grid::Grid(double l, double h, double deltax, double deltay) {
     double yGridPoints = _height_y / _delta_y;
     double xGridPoints = _length_x / _delta_x;
 
-        // Initialize gridPoints with a size of xGridPoints and a default value
-    gridPoints = std::make_shared<std::vector<std::vector<double>>>(yGridPoints, std::vector<double>(xGridPoints,initialValue));
+        // Initialize gridPoints with a size of xGridPoints and a default value of 95.3
+    gridPoints = std::vector<std::vector<double>>(yGridPoints, std::vector<double>(xGridPoints,initialValue));
 
 }
 
@@ -23,16 +23,14 @@ int Grid::Get_Columns() {return static_cast<int>(_length_x/_delta_x); }
 int Grid::Get_Rows() {return static_cast<int>(_height_y/_delta_y); }
 double Grid::delta_x() {return _delta_x; }
 double Grid::delta_y() {return _delta_y; }
-
-
-void Grid::update() {
-    std::for_each((*gridPoints).begin(), (*gridPoints).end(), [&](std::vector<double>& x){std::fill(x.begin(), x.end(), initialValue);});
+void Grid::update(std::vector<std::vector<double>>& gridpoints) {
+    std::for_each(gridpoints.begin(), gridpoints.end(), [&](std::vector<double>& x){std::fill(x.begin(), x.end(), initialValue);});
 
 }
 
 void Grid::set_initialValue(double iniVal){
     initialValue = iniVal;
-    update();
+    update(gridPoints);
 }
 
 void Grid::nameSelection(std::string name, std::vector<int> row, std::vector<int> column, int indx) {
@@ -47,4 +45,4 @@ void Grid::set_Boundary(Boundary& bndry) {
 }
 
 
-std::vector<Boundary> Grid::get_Boundaries() {return _Boundaries;}
+std::vector<Boundary>& Grid::get_Boundaries() {return _Boundaries;}

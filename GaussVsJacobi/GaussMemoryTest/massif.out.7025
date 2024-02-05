@@ -1,0 +1,840 @@
+desc: (none)
+cmd: ./out
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=4980767
+mem_heap_B=277704
+mem_heap_extra_B=984
+mem_stacks_B=0
+heap_tree=detailed
+n5: 277704 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 84224 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 84224 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 84224 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 83200 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n2: 83200 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n2: 83200 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 3200 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 1024 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 8000 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 8000 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 8000 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 8000 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n1: 8000 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n3: 8000 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 1 place, below massif's threshold (1.00%)
+       n1: 3200 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+       n0: 800 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5248 in 6 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=2
+#-----------
+time=1740923627
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=detailed
+n5: 276680 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 84000 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 84000 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 84000 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 84000 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n2: 84000 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n2: 84000 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 7200 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 7200 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 7200 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 7200 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n1: 7200 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n3: 7200 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+       n2: 3200 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n0: 0 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5248 in 6 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=3
+#-----------
+time=4193492285
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=7183666764
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=9020361135
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=11551381708
+mem_heap_B=275080
+mem_heap_extra_B=960
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=13779993720
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=15795863736
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=9
+#-----------
+time=18987657441
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=10
+#-----------
+time=21037150409
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=22940962285
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=12
+#-----------
+time=25113574836
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=13
+#-----------
+time=28372495063
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=14
+#-----------
+time=31093822050
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=15
+#-----------
+time=33266434667
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=16
+#-----------
+time=35091890837
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=17
+#-----------
+time=37107767102
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=18
+#-----------
+time=40142705179
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=19
+#-----------
+time=43177643519
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=20
+#-----------
+time=45204643620
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=21
+#-----------
+time=46727675095
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=detailed
+n5: 275880 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 83200 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 83200 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 83200 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 83200 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n2: 83200 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n2: 83200 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 3200 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 7200 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 7200 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 7200 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 7200 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n1: 7200 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n3: 7200 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+       n2: 3200 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n0: 0 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5248 in 6 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=22
+#-----------
+time=48743549660
+mem_heap_B=275080
+mem_heap_extra_B=960
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=23
+#-----------
+time=50266585335
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=24
+#-----------
+time=52282460005
+mem_heap_B=275080
+mem_heap_extra_B=960
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=53805495973
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=26
+#-----------
+time=55821370581
+mem_heap_B=275080
+mem_heap_extra_B=960
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=57344406757
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=28
+#-----------
+time=59360282005
+mem_heap_B=275080
+mem_heap_extra_B=960
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=29
+#-----------
+time=61051304255
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=30
+#-----------
+time=62731199551
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=65262159755
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=32
+#-----------
+time=68621948700
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=33
+#-----------
+time=70312961640
+mem_heap_B=275080
+mem_heap_extra_B=960
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=34
+#-----------
+time=71992855566
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=detailed
+n5: 276680 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 84000 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 84000 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 84000 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 84000 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n2: 84000 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n2: 84000 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 7200 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 7200 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 7200 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 7200 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n1: 7200 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n3: 7200 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+       n2: 3200 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n0: 0 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5248 in 6 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=35
+#-----------
+time=74512696040
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=36
+#-----------
+time=76203717159
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=37
+#-----------
+time=78723556998
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=38
+#-----------
+time=80403452483
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=detailed
+n5: 275880 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 83200 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 83200 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 83200 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 83200 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n2: 83200 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n2: 83200 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 3200 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 7200 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 7200 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 7200 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 7200 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n1: 7200 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n3: 7200 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+       n2: 3200 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n0: 0 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5248 in 6 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=39
+#-----------
+time=82934424087
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=40
+#-----------
+time=84614317662
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=86305340656
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=42
+#-----------
+time=87985233819
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=43
+#-----------
+time=90505075377
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=44
+#-----------
+time=92196099249
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=93875992714
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=95555889722
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=98086857059
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=48
+#-----------
+time=99766752073
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=49
+#-----------
+time=101446646701
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=102969680764
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=104492771712
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=52
+#-----------
+time=106015860988
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=53
+#-----------
+time=107538947991
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=54
+#-----------
+time=109062034892
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=detailed
+n5: 275880 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 83200 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 83200 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 83200 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 83200 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n2: 83200 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n2: 83200 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 3200 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 7200 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 7200 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 7200 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 7200 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n1: 7200 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n3: 7200 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 4000 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+       n2: 3200 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n0: 0 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5248 in 6 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=55
+#-----------
+time=110585121837
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=56
+#-----------
+time=112031143930
+mem_heap_B=283744
+mem_heap_extra_B=984
+mem_stacks_B=0
+heap_tree=peak
+n6: 283744 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 83200 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 83200 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 83200 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 83200 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n2: 83200 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n2: 83200 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n1: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 3200 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 8192 0x497B023: std::basic_filebuf<char, std::char_traits<char> >::_M_allocate_internal_buffer() (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 8192 0x497F015: std::basic_filebuf<char, std::char_traits<char> >::open(char const*, std::_Ios_Openmode) (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+   n1: 8192 0x497FA7D: std::basic_ofstream<char, std::char_traits<char> >::basic_ofstream(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::_Ios_Openmode) (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+    n1: 8192 0x10A9E6: writeCSV(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n0: 8192 0x10B3AB: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+ n1: 6400 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+  n1: 6400 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+   n2: 6400 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+    n1: 6400 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+     n1: 6400 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+      n3: 6400 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+       n2: 3200 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n2: 3200 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 2 places, all below massif's threshold (1.00%)
+       n0: 0 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5720 in 7 places, all below massif's threshold (1.00%)

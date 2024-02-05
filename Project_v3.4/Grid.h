@@ -4,6 +4,7 @@
 #include <algorithm>
 #include <string>
 #include "Boundary.h"
+#include <memory>
 
 
 
@@ -33,7 +34,7 @@ class Grid{
 	public:
 		std::vector<nameSelectionStruct> _name_selection;
 	    	Grid(double l, double h, double deltax, double deltay);
-		std::vector<std::vector<double>> gridPoints;
+		std::shared_ptr<std::vector<std::vector<double>>> gridPoints;
 		std::vector<int> _periodic_Walls_Index;
 		
 
@@ -43,11 +44,11 @@ class Grid{
 		double delta_x();
 		double delta_y();
 		
-		void update(std::vector<std::vector<double>>& gridpoints);
+		void update();
         	void set_initialValue(double iniVal);
         	void nameSelection(std::string name, std::vector<int> row, std::vector<int> column, int indx);
 		void set_Boundary(Boundary& bndry);
-		std::vector<Boundary>& get_Boundaries();
+		std::vector<Boundary> get_Boundaries();
 };
 
 

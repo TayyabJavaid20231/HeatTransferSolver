@@ -8,7 +8,6 @@
 #include <fstream>
 #include <iomanip>
 #include <chrono>
-#include <memory>
 
 // maybe external file 
 std::vector<int> makeVector(int start, int end = 0) {
@@ -113,7 +112,7 @@ int main() {
     std::cout << "\n***Note: For an example case Dirichlet for all walls and 50 50 150 50 Kelvin values can be used!\n";
 	for (auto i : myGrid._name_selection) {
 		if (!i.assignment_status){
-			std::cout << "\n" << i.name << ":";
+			std::cout << "\n" << i.name << " Boundary Condition" << ":";
 			std::cin >> BoundaryType;
 			Boundary boundary(BoundaryType, i, myGrid);
 		}
@@ -133,7 +132,7 @@ int main() {
 	double min_residual;
 	//std::cout << "\nMinimum Residual\n";
 	//std::cin >> min_residual;
-	min_residual = 0.00001;
+	min_residual = 0.0000001;
 
 	solver.iterate(numberOfIterations, min_residual);
 	
@@ -150,7 +149,7 @@ int main() {
 
 	
 	
-	writeCSV("output.csv", (*myGrid.gridPoints));
+	writeCSV("output.csv", myGrid.gridPoints);
 
 
 

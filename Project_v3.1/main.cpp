@@ -111,7 +111,7 @@ int main() {
     std::cout << "\n***Note: For an example case Dirichlet for all walls and 50 50 150 50 Kelvin values can be used!\n";
 	for (auto i : myGrid._name_selection) {
 		if (!i.assignment_status){
-			std::cout << "\n" << i.name << ":";
+			std::cout << "\n" << i.name << " Boundary Condition" << ":";
 			std::cin >> BoundaryType;
 			Boundary boundary(BoundaryType, i, myGrid);
 		}

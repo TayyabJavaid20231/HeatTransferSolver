@@ -5,6 +5,7 @@
 #include <iostream>
 #include <algorithm>
 #include "Grid.h"
+#include <memory>
 
 
 struct nameSelectionStruct;

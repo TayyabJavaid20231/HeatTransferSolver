@@ -1,5 +1,6 @@
 #include "Boundary.h"
 #include <string>
+#include <memory>
 
 Boundary::Boundary(std::string& boundarytype, nameSelectionStruct& nmslctin, Grid& gridData) : _grid(gridData), _boundary_Points_Index(nmslctin.points),  _boundary_Type(boundarytype) {
 
@@ -18,7 +19,7 @@ Boundary::Boundary(std::string& boundarytype, nameSelectionStruct& nmslctin, Gri
             std::cin >> _temperature;
             // _temperature = 50;
             //Setting up temperature at the boundary
-            std::for_each(_boundary_Points_Index.begin(), _boundary_Points_Index.end(), [&](std::array<int,2>& x) {gridData.gridPoints[x[0]][x[1]] = _temperature;});
+            std::for_each(_boundary_Points_Index.begin(), _boundary_Points_Index.end(), [&](std::array<int,2>& x) {(*_grid.gridPoints)[x[0]][x[1]] = _temperature;});
         
         }
         else if (_boundary_Type == "Insulation"){
@@ -43,7 +44,7 @@ Boundary::Boundary(std::string& boundarytype, nameSelectionStruct& nmslctin, Gri
 //				else {double delta = _grid.delta_y();}
             
             
-            std::for_each(_boundary_Points_Index.begin(), _boundary_Points_Index.end(), [&](std::array<int,2>& x){_grid.gridPoints[x[0]][x[1]] =   _temperature_inf - (_flux * _grid.delta_x());});
+            std::for_each(_boundary_Points_Index.begin(), _boundary_Points_Index.end(), [&](std::array<int,2>& x){(*_grid.gridPoints)[x[0]][x[1]] =   _temperature_inf - (_flux * _grid.delta_x());});
             //for (auto i = 0; i< _ghost_layer.size(); i++) {_ghost_layer[i] = _temperature_inf;}
         
         }
@@ -70,7 +71,7 @@ Boundary::Boundary(std::string& boundarytype, nameSelectionStruct& nmslctin, Gri
         }
         
         else if (_boundary_Type == "Periodic") {
-        	//for (auto i = 0; i< _ghost_layer.size(); i++) {_ghost_layer[i] = _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]];}
+        	//for (auto i = 0; i< _ghost_layer.size(); i++) {_ghost_layer[i] = (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]];}
         	applyPeriodic();
         	_grid._periodic_Walls_Index.push_back(nmslctin.index);
         		
@@ -102,7 +103,7 @@ Boundary::Boundary(std::string& boundarytype, nameSelectionStruct& nmslctin, Gri
 
 void Boundary::set_BoundaryTemperature(double temp) {
     _temperature = temp;
-    std::for_each(_boundary_Points_Index.begin(), _boundary_Points_Index.end(), [&](std::array<int,2>& x) {_grid.gridPoints[x[0]][x[1]] = _temperature;});
+    std::for_each(_boundary_Points_Index.begin(), _boundary_Points_Index.end(), [&](std::array<int,2>& x) {(*_grid.gridPoints)[x[0]][x[1]] = _temperature;});
 }
 
 
@@ -110,13 +111,13 @@ void Boundary::set_BoundaryTemperature(double temp) {
 void Boundary::applyInsulation() {
     
     for (auto idx = 0; idx < _boundary_Points_Index.size(); idx++) {
-            _ghost_layer[idx] = _grid.gridPoints[_boundary_Points_Index[idx][0]][_boundary_Points_Index[idx][1]];        
+            _ghost_layer[idx] = (*_grid.gridPoints)[_boundary_Points_Index[idx][0]][_boundary_Points_Index[idx][1]];        
     }
 }
 
 
 void Boundary::applyPeriodic() {
-	for (auto i = 0; i< _ghost_layer.size(); i++) {_ghost_layer[i] = _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]];}
+	for (auto i = 0; i< _ghost_layer.size(); i++) {_ghost_layer[i] = (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]];}
 
 }
 
@@ -126,19 +127,19 @@ void Boundary::applyInsulationBoundary() {
     for (auto i=1; i <  _boundary_Points_Index.size()-1; i++) {
     
         if ((_boundary_Points_Index[i][0] - 1) == -1){  j_minus1 = _ghost_layer[i]; }
-        else { j_minus1 = _grid.gridPoints[_boundary_Points_Index[i][0]-1][_boundary_Points_Index[i][1]];}
+        else { j_minus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]-1][_boundary_Points_Index[i][1]];}
         
         if ((_boundary_Points_Index[i][1] - 1) == -1){  i_minus1 = _ghost_layer[i]; }
-        else{ i_minus1 = _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]-1];}
+        else{ i_minus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]-1];}
         
         if ((_boundary_Points_Index[i][0] + 1) == _grid.Get_Rows()){  j_plus1 = _ghost_layer[i]; }
-        else{ j_plus1 = _grid.gridPoints[_boundary_Points_Index[i][0]+1][_boundary_Points_Index[i][1]];}
+        else{ j_plus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]+1][_boundary_Points_Index[i][1]];}
         
         if ((_boundary_Points_Index[i][1] + 1) == _grid.Get_Rows()){  i_plus1 = _ghost_layer[i]; }
-        else{ i_plus1 = _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]+1];}
+        else{ i_plus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]+1];}
         
         
-        _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = (i_minus1 + i_plus1 + j_minus1 + j_plus1)/4;
+        (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = (i_minus1 + i_plus1 + j_minus1 + j_plus1)/4;
         
     }
 
@@ -149,12 +150,12 @@ void Boundary::applyConvectionBoundary() {
     if (_boundary_Points_Index[0][0] == _boundary_Points_Index[1][0]) {
         if (_boundary_Points_Index[0][0] == 0) {
             for (auto i=0; i <  _boundary_Points_Index.size(); i++) {
-                _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_x() * _temperature_inf) - (_k * _grid.gridPoints[_boundary_Points_Index[i][0]+1][_boundary_Points_Index[i][1]])) / (_h*_grid.delta_x() - _k);
+                (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_x() * _temperature_inf) - (_k * (*_grid.gridPoints)[_boundary_Points_Index[i][0]+1][_boundary_Points_Index[i][1]])) / (_h*_grid.delta_x() - _k);
             }
         }
         else {
             for (auto i=0; i <  _boundary_Points_Index.size(); i++) {
-                _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_x() * _temperature_inf) - (_k * _grid.gridPoints[_boundary_Points_Index[i][0]-1][_boundary_Points_Index[i][1]])) / (_h*_grid.delta_x() - _k);
+                (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_x() * _temperature_inf) - (_k * (*_grid.gridPoints)[_boundary_Points_Index[i][0]-1][_boundary_Points_Index[i][1]])) / (_h*_grid.delta_x() - _k);
             }
         }
         }
@@ -164,13 +165,13 @@ void Boundary::applyConvectionBoundary() {
     else {
         if (_boundary_Points_Index[0][1] == 0) {
             for (auto i=0; i <  _boundary_Points_Index.size(); i++) {
-                _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_y() * _temperature_inf) - (_k * _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]+1])) / (_h*_grid.delta_y() - _k);
+                (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_y() * _temperature_inf) - (_k * (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]+1])) / (_h*_grid.delta_y() - _k);
         
             }
         }
         else {
             for (auto i=0; i <  _boundary_Points_Index.size(); i++) {
-                _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_y() * _temperature_inf) - (_k * _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]-1])) / (_h*_grid.delta_y() - _k);
+                (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = ((_h * _grid.delta_y() * _temperature_inf) - (_k * (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]-1])) / (_h*_grid.delta_y() - _k);
         
         }
     
@@ -187,25 +188,25 @@ void Boundary::applyPeriodicBoundary() {
     for (auto i=1; i <  _boundary_Points_Index.size()-1; i++) {
     
         if ((_boundary_Points_Index[i][0] - 1) == -1){  j_minus1 = _ghost_layer[i]; }
-        else { j_minus1 = _grid.gridPoints[_boundary_Points_Index[i][0]-1][_boundary_Points_Index[i][1]];}
+        else { j_minus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]-1][_boundary_Points_Index[i][1]];}
         
         if ((_boundary_Points_Index[i][1] - 1) == -1){  i_minus1 = _ghost_layer[i]; }
-        else{ i_minus1 = _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]-1];}
+        else{ i_minus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]-1];}
         
         if ((_boundary_Points_Index[i][0] + 1) == _grid.Get_Rows()){  j_plus1 = _ghost_layer[i]; }
-        else{ j_plus1 = _grid.gridPoints[_boundary_Points_Index[i][0]+1][_boundary_Points_Index[i][1]];}
+        else{ j_plus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]+1][_boundary_Points_Index[i][1]];}
         
         if ((_boundary_Points_Index[i][1] + 1) == _grid.Get_Rows()){  i_plus1 = _ghost_layer[i]; }
-        else{ i_plus1 = _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]+1];}
+        else{ i_plus1 = (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]+1];}
         
         
-        _grid.gridPoints[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = (i_minus1 + i_plus1 + j_minus1 + j_plus1)/4;
+        (*_grid.gridPoints)[_boundary_Points_Index[i][0]][_boundary_Points_Index[i][1]] = (i_minus1 + i_plus1 + j_minus1 + j_plus1)/4;
         
     }
     std::vector<std::array<int,2>>& Periodic2Idx = _grid._name_selection[_grid._periodic_Walls_Index[1]].points;
     for (auto ind = 0; ind < _boundary_Points_Index.size(); ind++) {
     	
-    	_grid.gridPoints[Periodic2Idx[ind][0]][Periodic2Idx[ind][1]] = _grid.gridPoints[_boundary_Points_Index[ind][0]][_boundary_Points_Index[ind][1]];
+    	(*_grid.gridPoints)[Periodic2Idx[ind][0]][Periodic2Idx[ind][1]] = (*_grid.gridPoints)[_boundary_Points_Index[ind][0]][_boundary_Points_Index[ind][1]];
     
     }
 }

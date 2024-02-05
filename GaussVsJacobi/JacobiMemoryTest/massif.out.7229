@@ -1,0 +1,620 @@
+desc: (none)
+cmd: ./out
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=12870291
+mem_heap_B=357480
+mem_heap_extra_B=1768
+mem_stacks_B=0
+heap_tree=peak
+n6: 357480 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 163200 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 163200 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n2: 163200 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 163200 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n2: 163200 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n2: 163200 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n2: 160000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 80000 0x11738B: std::vector<double, std::allocator<double> >* std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*>(__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, __gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 80000 0x11733A: std::vector<double, std::allocator<double> >* std::uninitialized_copy<__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*>(__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, __gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n1: 80000 0x1172CC: std::vector<double, std::allocator<double> >* std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > >(__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, __gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+           n1: 80000 0x117194: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+            n1: 80000 0x116886: Solver::iterate_InternalDomain() (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+             n1: 80000 0x116CC8: Solver::iterate(int, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+              n0: 80000 0x10B2B6: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n0: 3200 in 1 place, below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 6400 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 6400 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n2: 6400 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 6400 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n1: 6400 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n1: 6400 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n0: 6400 in 4 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4800 0x112672: __gnu_cxx::new_allocator<std::vector<double, std::allocator<double> > >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 4800 0x111F8F: std::allocator_traits<std::allocator<std::vector<double, std::allocator<double> > > >::allocate(std::allocator<std::vector<double, std::allocator<double> > >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n1: 4800 0x11172F: std::_Vector_base<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 4800 0x110A08: std::_Vector_base<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n1: 4800 0x10FE30: std::_Vector_base<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_Vector_base(unsigned long, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n0: 4800 in 2 places, all below massif's threshold (1.00%)
+ n0: 2848 in 5 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=2
+#-----------
+time=1932890724
+mem_heap_B=351080
+mem_heap_extra_B=1704
+mem_stacks_B=0
+heap_tree=detailed
+n6: 351080 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 156800 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 156800 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n2: 156800 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 156800 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n2: 156800 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n2: 156800 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n2: 153600 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 73600 0x11738B: std::vector<double, std::allocator<double> >* std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*>(__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, __gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 73600 0x11733A: std::vector<double, std::allocator<double> >* std::uninitialized_copy<__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*>(__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, __gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n1: 73600 0x1172CC: std::vector<double, std::allocator<double> >* std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > >(__gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, __gnu_cxx::__normal_iterator<std::vector<double, std::allocator<double> > const*, std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > >, std::vector<double, std::allocator<double> >*, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+           n1: 73600 0x117194: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+            n1: 73600 0x116886: Solver::iterate_InternalDomain() (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+             n1: 73600 0x116CC8: Solver::iterate(int, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+              n0: 73600 0x10B2B6: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n0: 3200 in 1 place, below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 6400 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 6400 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n2: 6400 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 6400 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n1: 6400 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n1: 6400 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n0: 6400 in 4 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 4800 0x112672: __gnu_cxx::new_allocator<std::vector<double, std::allocator<double> > >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 4800 0x111F8F: std::allocator_traits<std::allocator<std::vector<double, std::allocator<double> > > >::allocate(std::allocator<std::vector<double, std::allocator<double> > >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n1: 4800 0x11172F: std::_Vector_base<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 4800 0x110A08: std::_Vector_base<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n1: 4800 0x10FE30: std::_Vector_base<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_Vector_base(unsigned long, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n0: 4800 in 2 places, all below massif's threshold (1.00%)
+ n0: 2848 in 5 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=3
+#-----------
+time=3948726946
+mem_heap_B=356680
+mem_heap_extra_B=1760
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=5356875797
+mem_heap_B=354280
+mem_heap_extra_B=1736
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=7495854324
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=9642751134
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=11408708484
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=13382427887
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=9
+#-----------
+time=14940627455
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=detailed
+n5: 276680 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 107528 0x4CC3C12: monstartup (gmon.c:153)
+  n1: 107528 0x10A720: __gmon_start__ (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n1: 107528 0x4846015: ??? (in /usr/libexec/valgrind/vgpreload_massif-amd64-linux.so)
+    n1: 107528 0x4000D57: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+     n1: 107528 0x4006439: call_init.part.0 (dl-init.c:56)
+      n1: 107528 0x40065F8: call_init (dl-init.c:33)
+       n1: 107528 0x40065F8: _dl_init (dl-init.c:84)
+        n0: 107528 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 84000 0x11258D: __gnu_cxx::new_allocator<double>::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 84000 0x111EFF: std::allocator_traits<std::allocator<double> >::allocate(std::allocator<double>&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n2: 84000 0x111675: std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 84000 0x110892: std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n2: 84000 0x10FCCE: std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n2: 84000 0x111CFC: std::vector<double, std::allocator<double> >::vector(std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n2: 80000 0x1126C2: void std::_Construct<std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > const&>(std::vector<double, std::allocator<double> >*, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 80000 0x111FD8: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 80000 0x111771: std::vector<double, std::allocator<double> >* std::uninitialized_fill_n<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n1: 80000 0x110A7E: std::vector<double, std::allocator<double> >* std::__uninitialized_fill_n_a<std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> >, std::vector<double, std::allocator<double> > >(std::vector<double, std::allocator<double> >*, unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > >&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+           n1: 80000 0x10FE9B: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::_M_fill_initialize(unsigned long, std::vector<double, std::allocator<double> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+            n1: 80000 0x10F777: std::vector<std::vector<double, std::allocator<double> >, std::allocator<std::vector<double, std::allocator<double> > > >::vector(unsigned long, std::vector<double, std::allocator<double> > const&, std::allocator<std::vector<double, std::allocator<double> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+             n1: 80000 0x10ECE0: Grid::Grid(double, double, double, double) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+              n0: 80000 0x10AD32: main (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n2: 4000 0x111283: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+      n0: 0 in 1 place, below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n1: 72704 0x4910939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+  n1: 72704 0x400647D: call_init.part.0 (dl-init.c:70)
+   n1: 72704 0x4006567: call_init (dl-init.c:33)
+    n1: 72704 0x4006567: _dl_init (dl-init.c:117)
+     n0: 72704 0x40202C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 7200 0x10E679: __gnu_cxx::new_allocator<std::array<int, 2ul> >::allocate(unsigned long, void const*) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+  n1: 7200 0x10E44E: std::allocator_traits<std::allocator<std::array<int, 2ul> > >::allocate(std::allocator<std::array<int, 2ul> >&, unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+   n2: 7200 0x10E009: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_allocate(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+    n1: 7200 0x10DA86: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_M_create_storage(unsigned long) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+     n1: 7200 0x10D1F6: std::_Vector_base<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::_Vector_base(unsigned long, std::allocator<std::array<int, 2ul> > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+      n3: 7200 0x10C56C: std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > >::vector(std::vector<std::array<int, 2ul>, std::allocator<std::array<int, 2ul> > > const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+       n2: 4000 0x1111E3: Boundary::Boundary(Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 3200 0x111314: void __gnu_cxx::new_allocator<Boundary>::construct<Boundary, Boundary const&>(Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 3200 0x1104AB: void std::allocator_traits<std::allocator<Boundary> >::construct<Boundary, Boundary const&>(std::allocator<Boundary>&, Boundary*, Boundary const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 800 in 2 places, all below massif's threshold (1.00%)
+       n2: 3200 0x10B9A1: nameSelectionStruct::nameSelectionStruct(nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+        n1: 3200 0x110F74: void __gnu_cxx::new_allocator<nameSelectionStruct>::construct<nameSelectionStruct, nameSelectionStruct const&>(nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+         n1: 3200 0x1101E3: void std::allocator_traits<std::allocator<nameSelectionStruct> >::construct<nameSelectionStruct, nameSelectionStruct const&>(std::allocator<nameSelectionStruct>&, nameSelectionStruct*, nameSelectionStruct const&) (in /home/tayyab_javaid/AdvanceProgramming/Project_v3/GaussVsJacobi/JacobiMemoryTest/out)
+          n0: 3200 in 2 places, all below massif's threshold (1.00%)
+        n0: 0 in 1 place, below massif's threshold (1.00%)
+       n0: 0 in 2 places, all below massif's threshold (1.00%)
+    n0: 0 in 1 place, below massif's threshold (1.00%)
+ n0: 5248 in 6 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=10
+#-----------
+time=16845093701
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=18749554278
+mem_heap_B=282280
+mem_heap_extra_B=1016
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=12
+#-----------
+time=20827150893
+mem_heap_B=291880
+mem_heap_extra_B=1112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=13
+#-----------
+time=22662362656
+mem_heap_B=300680
+mem_heap_extra_B=1200
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=14
+#-----------
+time=25155483965
+mem_heap_B=313480
+mem_heap_extra_B=1328
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=15
+#-----------
+time=27336963171
+mem_heap_B=324680
+mem_heap_extra_B=1440
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=16
+#-----------
+time=29830081940
+mem_heap_B=337480
+mem_heap_extra_B=1568
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=17
+#-----------
+time=31699921035
+mem_heap_B=347080
+mem_heap_extra_B=1664
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=18
+#-----------
+time=33258120266
+mem_heap_B=355080
+mem_heap_extra_B=1744
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=19
+#-----------
+time=36070362940
+mem_heap_B=317480
+mem_heap_extra_B=1368
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=20
+#-----------
+time=38670923560
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=21
+#-----------
+time=40748523083
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=22
+#-----------
+time=43345527897
+mem_heap_B=287080
+mem_heap_extra_B=1064
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=23
+#-----------
+time=44903733749
+mem_heap_B=296680
+mem_heap_extra_B=1160
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=24
+#-----------
+time=46981341630
+mem_heap_B=309480
+mem_heap_extra_B=1288
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=48539547474
+mem_heap_B=319080
+mem_heap_extra_B=1384
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=26
+#-----------
+time=50617155352
+mem_heap_B=331880
+mem_heap_extra_B=1512
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=53214165336
+mem_heap_B=347880
+mem_heap_extra_B=1672
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=28
+#-----------
+time=54772371137
+mem_heap_B=357480
+mem_heap_extra_B=1768
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=29
+#-----------
+time=56857447962
+mem_heap_B=327880
+mem_heap_extra_B=1472
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=30
+#-----------
+time=59977409161
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=62055008649
+mem_heap_B=276680
+mem_heap_extra_B=976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=32
+#-----------
+time=64444251642
+mem_heap_B=285480
+mem_heap_extra_B=1048
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=33
+#-----------
+time=67768418758
+mem_heap_B=304680
+mem_heap_extra_B=1240
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=34
+#-----------
+time=70261544132
+mem_heap_B=319080
+mem_heap_extra_B=1384
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=35
+#-----------
+time=72754669579
+mem_heap_B=333480
+mem_heap_extra_B=1528
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=36
+#-----------
+time=75247794869
+mem_heap_B=347880
+mem_heap_extra_B=1672
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=37
+#-----------
+time=76909878396
+mem_heap_B=357480
+mem_heap_extra_B=1768
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=38
+#-----------
+time=78579428693
+mem_heap_B=343080
+mem_heap_extra_B=1624
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=39
+#-----------
+time=80241507078
+mem_heap_B=319080
+mem_heap_extra_B=1384
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=40
+#-----------
+time=83569228213
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=86062346436
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=42
+#-----------
+time=89386502954
+mem_heap_B=284680
+mem_heap_extra_B=1040
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=43
+#-----------
+time=91879619497
+mem_heap_B=294280
+mem_heap_extra_B=1136
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=44
+#-----------
+time=95203778083
+mem_heap_B=307880
+mem_heap_extra_B=1272
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=96865858969
+mem_heap_B=315080
+mem_heap_extra_B=1344
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=99358981628
+mem_heap_B=326280
+mem_heap_extra_B=1456
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=101021062515
+mem_heap_B=333480
+mem_heap_extra_B=1528
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=48
+#-----------
+time=103514182141
+mem_heap_B=343880
+mem_heap_extra_B=1632
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=49
+#-----------
+time=105176262732
+mem_heap_B=351080
+mem_heap_extra_B=1704
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=106584412719
+mem_heap_B=356680
+mem_heap_extra_B=1760
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=108000031982
+mem_heap_B=356680
+mem_heap_extra_B=1760
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=52
+#-----------
+time=109408181197
+mem_heap_B=336680
+mem_heap_extra_B=1560
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=53
+#-----------
+time=110816330500
+mem_heap_B=316680
+mem_heap_extra_B=1360
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=54
+#-----------
+time=112224479856
+mem_heap_B=296680
+mem_heap_extra_B=1160
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=55
+#-----------
+time=113632629006
+mem_heap_B=275080
+mem_heap_extra_B=960
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=56
+#-----------
+time=115044326375
+mem_heap_B=275880
+mem_heap_extra_B=968
+mem_stacks_B=0
+heap_tree=empty

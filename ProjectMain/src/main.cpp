@@ -299,7 +299,6 @@ int main() {
                             LeftWall   -> Convection -> h = 60  -> k = 1 -> T_inf = 200 ||
                             RightWall  -> Dirichlet  -> T = 300                         ||
                             Solver Method -> jacobi 
-
                       */
         std::cout <<"\n*-----------------------------------------------------*\n"
         << "This is a PDE solver for 2D Steady State Heat Transfer!\n" 

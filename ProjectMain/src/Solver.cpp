@@ -4,11 +4,15 @@
 #include <algorithm>
 
 
-Solver::Solver(Grid& grid) : _grid(grid) {
+Solver::Solver(Grid& grid, std::string method) : _grid(grid) {
     // Ask for the solver method when creating an instance of the Solver class
-    std::cout << "\nPlease state the solver method from the options below.\n(jacobi or gauss)\nSolver Method: ";
-    // std::cin >> _method;
-    _method = "gauss";
+    if (method == "m"){
+        std::cout << "\nPlease state the solver method from the options below.\n(jacobi or gauss)\nSolver Method: ";
+        std::cin >> _method;
+    }
+    else{
+        _method = method;
+    }
 }
 
 void Solver::iterate_GhostLayers() {
@@ -95,7 +99,7 @@ void Solver::iterate(int num_iter, double min_res) {
         _residual = std::abs(Before_rms - After_rms);
         iter++;
         Before_rms = After_rms;
-        std::cout << "Iteration\t" << iter << "\t" << "Residual\t" << std::setprecision(6) << _residual << std::endl;
+        // std::cout << "Iteration\t" << iter << "\t" << "Residual\t" << std::setprecision(6) << _residual << std::endl;
         }
     while((iter < num_iter) &&  (_residual > min_res));
 

@@ -1,3 +1,0 @@
-/home/tayyab_javaid/AdvanceProgramming/Project_v3/Project_v3.01/Project_v3.01/build/CMakeFiles/output.dir
-/home/tayyab_javaid/AdvanceProgramming/Project_v3/Project_v3.01/Project_v3.01/build/CMakeFiles/edit_cache.dir
-/home/tayyab_javaid/AdvanceProgramming/Project_v3/Project_v3.01/Project_v3.01/build/CMakeFiles/rebuild_cache.dir

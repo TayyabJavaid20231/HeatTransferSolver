@@ -18,7 +18,7 @@ class Solver  {
 		
 	
 	public:
-		Solver(Grid& grid); //  : _grid(grid)
+		Solver(Grid& grid, std::string method = "m"); //  : _grid(grid)
 
 		
 		
